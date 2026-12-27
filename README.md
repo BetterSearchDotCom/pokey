@@ -1,2 +1,127 @@
-# pokey
-Pokey Launcher. A small program that installs our games and keeps them up to date. Nothing to download yet.
+<p align="center">
+  <img src="pictures/banner.jpg" alt="Pokey Launcher. All our games in one place, always the newest version. Beside it a badger, a fox and an opossum in baby bonnets, looking grim.">
+</p>
+
+<p align="center">
+  <b>One small program. It installs our games, keeps them fresh, and gets out of your way.</b>
+</p>
+
+<p align="center">
+  <a href="#the-game">The game</a> &nbsp;•&nbsp;
+  <a href="#how-it-works">How it works</a> &nbsp;•&nbsp;
+  <a href="#good-manners">Good manners</a> &nbsp;•&nbsp;
+  <a href="#is-it-safe">Is it safe?</a> &nbsp;•&nbsp;
+  <a href="#questions">Questions</a>
+</p>
+
+> [!NOTE]
+> **There is nothing to download yet.** The first public version is being finished right now. As soon as it's ready, the download button will be right here.
+
+<br>
+
+<p align="center">
+  <img src="pictures/launcher.webp" width="880" alt="The launcher's window: Swordfight Newborn is installed and ready, with what's new on the left and a big Play button on the right.">
+</p>
+
+## The game
+
+### Swordfight Newborn
+
+*Small animals, large swords, bad vegetables.*
+
+Something has gone very wrong in the vegetable garden. The carrots have fangs. The peas shoot. The onions cry, and then so do you.
+
+Somebody has to deal with it, and the only ones awake are three newborns with swords that are much too big for them. Pick one, go in alone or with a friend, and grow up on the way. If you fall, you're a baby again, but your family remembers.
+
+<p align="center">
+  <img src="pictures/heroes.webp" width="880" alt="The three heroes. Knight, a badger: stands in front, blocks, and hits back harder. Rogue, a fox: two blades, quick paws, very dirty tricks. Necromancer, an opossum: never fights alone, the skeletons do the work.">
+</p>
+
+- **Five maps,** built anew for every run, and a boss waiting at the end.
+- **19 weapons,** each with a big swing of its own. One of them is a shovel.
+- **You really grow up.** Your hero starts in a nappy and gets bigger, stronger and better dressed.
+- **The Family Tree** stays when everything else is lost, and makes the next newborn a little less helpless.
+- **One or two players,** on Windows, with mouse and keyboard.
+
+<table>
+  <tr>
+    <td width="50%"><img src="pictures/scene_carrot.jpg" alt="A grinning cabbage and a carrot with fangs stand right in front of the player."><br><sub>They were friendlier in the soup.</sub></td>
+    <td width="50%"><img src="pictures/scene_peas.jpg" alt="Three peas with teeth in one pod, one of them asleep with a nightcap."><br><sub>Three peas. One of them is on night shift.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="pictures/scene_onion.jpg" alt="A big purple onion in a cellar, crying thick tears."><br><sub>Please don't feel sorry for it. That's how it gets you.</sub></td>
+    <td width="50%"><img src="pictures/scene_mushroom.jpg" alt="A purple mushroom with a skull on its cap is about to burst in a greenhouse."><br><sub>When it says "Get away", get away.</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>All scenes are from the running game. It's still growing, so some things will look different.</sub></p>
+
+## How it works
+
+1. **Get the launcher.** It's a single file of less than 1 MB, smaller than most photos on your phone. You don't need an account, and it doesn't ask for administrator rights.
+2. **Press Install.** Choose a drive with room. Swordfight Newborn needs about 2.5 GB.
+3. **Press Play.** When there's a new version, the button says **Update** instead. That's all there is to learn.
+
+## Good manners
+
+A launcher should be polite. This one tries to be:
+
+- **It loads only what's new.** An update fetches the parts that changed, not the whole game again.
+- **It can be interrupted.** Internet gone, laptop closed, cat on the power button: it goes on where it stopped.
+- **The old version waits.** Until the new one is complete and checked, you can keep playing the one you have.
+- **It works offline.** Without internet, Play still plays.
+- **Your progress is yours.** What you've earned is kept on your own PC, apart from the game's files.
+- **It tells you what changed.** In words for players, before you update.
+
+<p align="center">
+  <img src="pictures/patch_notes.webp" width="720" alt="The patch notes page: what's new, what changed in the balance, what got easier to understand.">
+</p>
+
+## Is it safe?
+
+A fair question about any program from the internet. Here's what this one does:
+
+- **Everything is checked.** Every piece of a download has a fingerprint, and the list of fingerprints is signed. If a single letter is wrong, the piece is thrown away and fetched again.
+- **The launcher talks to one place only:** this page here on GitHub.
+- **The launcher doesn't collect anything.** No sign-in, no statistics, no advertising.
+- **The game goes online only to play with a friend.** For that it uses a free service from Epic, the makers of the Unreal Engine. Epic gets a made-up number for your PC, the code for joining, the version of the game and which Windows you have. It doesn't get your name or your e-mail. As with every connection, Epic and your friend's PC see your internet address.
+- **If something goes wrong,** you can pack a report with one click. It stays on your PC until you send it to us yourself.
+
+> [!TIP]
+> Windows may show a blue warning when you start the launcher for the first time. It does that with small programs it doesn't know yet, because a paid certificate is missing. Only go on if you got the launcher from this page.
+
+## Questions
+
+<details>
+<summary><b>What kind of PC do I need?</b></summary>
+<br>
+
+Windows 10 or 11, a graphics card made for games, and about 2.5 GB of free space. If the picture stutters, turn the quality down in the game's settings.
+</details>
+
+<details>
+<summary><b>My friend and I can't play together. Why?</b></summary>
+<br>
+
+Most often one of you has an older version. The launcher shows your version in large letters: compare them, and press Update where needed.
+</details>
+
+<details>
+<summary><b>How do I get rid of it?</b></summary>
+<br>
+
+Games can be removed inside the launcher, and the launcher itself in Windows' list of apps. Your saved progress stays, in case you change your mind.
+</details>
+
+<details>
+<summary><b>I found a mistake, or I have an idea.</b></summary>
+<br>
+
+Wonderful. Write it under <a href="../../issues">Issues</a>, in your own words. A picture helps a lot.
+</details>
+
+<br>
+
+<p align="center">
+  <sub>Made with care, and with far too many vegetables.</sub>
+</p>
