@@ -14,8 +14,13 @@
   <a href="#questions">Questions</a>
 </p>
 
-> [!NOTE]
-> **There is nothing to download yet.** The first public version is being finished right now. As soon as it's ready, the download button will be right here.
+<p align="center">
+  <a href="https://github.com/BetterSearchDotCom/pokey/releases/latest/download/PokeyLauncher.exe"><img src="pictures/download.png" width="520" alt="Download the Pokey Launcher"></a>
+</p>
+
+<p align="center">
+  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.03</b>, a download of 2.2 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
+</p>
 
 <br>
 
@@ -74,7 +79,7 @@ A launcher should be polite. This one tries to be:
 - **It tells you what changed.** In words for players, before you update.
 
 <p align="center">
-  <img src="pictures/patch_notes.webp" width="720" alt="The patch notes page: what's new, what changed in the balance, what got easier to understand.">
+  <img src="pictures/patch_notes.webp" width="720" alt="The patch notes page: what got easier to understand, what looks better, what is fixed, and which problems we know.">
 </p>
 
 ## Is it safe?
