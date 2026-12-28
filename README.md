@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.03</b>, a download of 2.2 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
+  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.04</b>, a download of 2.2 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
 </p>
 
 <br>
