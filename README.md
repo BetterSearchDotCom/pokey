@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="pictures/banner.jpg" alt="Pokey Launcher. All our games in one place, always the newest version. Beside it a badger, a fox and an opossum in baby bonnets, looking grim.">
+  <img src="pictures/banner.jpg" alt="Pokey Launcher. All our games in one place, always the newest version. Beside it three small heroes in baby bonnets with a sword, two blades and a scythe, looking grim.">
 </p>
 
 <p align="center">
@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="#the-game">The game</a> &nbsp;•&nbsp;
+  <a href="#where-its-going">Where it's going</a> &nbsp;•&nbsp;
   <a href="#how-it-works">How it works</a> &nbsp;•&nbsp;
   <a href="#good-manners">Good manners</a> &nbsp;•&nbsp;
   <a href="#is-it-safe">Is it safe?</a> &nbsp;•&nbsp;
@@ -39,7 +40,7 @@ Something has gone very wrong in the vegetable garden. The carrots have fangs. T
 Somebody has to deal with it, and the only ones awake are three newborns with swords that are much too big for them. Pick one, go in alone or with a friend, and grow up on the way. If you fall, you're a baby again, but your family remembers.
 
 <p align="center">
-  <img src="pictures/heroes.webp" width="880" alt="The three heroes. Knight, a badger: stands in front, blocks, and hits back harder. Rogue, a fox: two blades, quick paws, very dirty tricks. Necromancer, an opossum: never fights alone, the skeletons do the work.">
+  <img src="pictures/heroes.webp" width="880" alt="The three heroes. Knight: stands in front, blocks, and hits back harder. Rogue: two blades, quick paws, very dirty tricks. Necromancer: never fights alone, the skeletons do the work.">
 </p>
 
 - **Five maps,** built anew for every run, and a boss waiting at the end.
@@ -50,16 +51,34 @@ Somebody has to deal with it, and the only ones awake are three newborns with sw
 
 <table>
   <tr>
-    <td width="50%"><img src="pictures/scene_carrot.jpg" alt="A grinning cabbage and a carrot with fangs stand right in front of the player."><br><sub>They were friendlier in the soup.</sub></td>
-    <td width="50%"><img src="pictures/scene_peas.jpg" alt="Three peas with teeth in one pod, one of them asleep with a nightcap."><br><sub>Three peas. One of them is on night shift.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="pictures/scene_onion.jpg" alt="A big purple onion in a cellar, crying thick tears."><br><sub>Please don't feel sorry for it. That's how it gets you.</sub></td>
-    <td width="50%"><img src="pictures/scene_mushroom.jpg" alt="A purple mushroom with a skull on its cap is about to burst in a greenhouse."><br><sub>When it says "Get away", get away.</sub></td>
+    <td width="50%"><img src="pictures/scene_peas.jpg" alt="Three peas with teeth in one pod, one of them asleep with a nightcap. In front of them two furry paws with blades, and a kick on its way."><br><sub>Three peas. One of them is on night shift.</sub></td>
+    <td width="50%"><img src="pictures/scene_onion.jpg" alt="A big purple onion with wet eyes in the garden at night, crying thick tears in front of a furry paw with a sword."><br><sub>Please don't feel sorry for it. That's how it gets you.</sub></td>
   </tr>
 </table>
 
-<p align="center"><sub>All scenes are from the running game. It's still growing, so some things will look different.</sub></p>
+<p align="center"><sub>Both scenes are from the running game. It's still growing, so some things will look different.</sub></p>
+
+## Where it's going
+
+<p align="center">
+  <img src="pictures/roadmap.webp" width="880" alt="The five acts: the Garden, the Night Market, the Kitchen, the Cold Store and the Heap.">
+</p>
+
+Five acts, one long journey. Each act has its own places, its own vegetables and its own bosses, and your hero keeps everything on the way: level, talents, items and weapon.
+
+| Version | What's coming |
+|---|---|
+| **0.1** | **The Garden, finished.** A fourth hero, the Mage. New talent trees, harder bosses, and skins you have to earn. |
+| **0.11** | **Pumpernickel,** who lifts everything: enemies, barrels, a piece of the floor. |
+| **0.2** | **The Night Market.** The floor moves here, and everything has a weight. |
+| 0.21 | A new hero, **the Cook.** |
+| **0.3** | **The Kitchen.** Heat changes the vegetables. Some get soft, some get angry. |
+| 0.31 | A new hero, **the Slider.** |
+| **0.4** | **The Cold Store.** You choose whom you wake. |
+| 0.41 | A new hero, **the Digger.** |
+| **0.5** | **The Heap.** The journey is complete: five acts, eight heroes, 40 levels. |
+
+There are no dates. A version comes when it's good, and plans can still change on the way.
 
 ## How it works
 
