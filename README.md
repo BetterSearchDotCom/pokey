@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="pictures/banner.jpg" alt="Pokey Launcher. All our games in one place, always the newest version. Beside it three small heroes in baby bonnets with a sword, two blades and a scythe, looking grim.">
+  <img src="pictures/banner.jpg" alt="Pokey Launcher. All our games in one place, always the newest version. Three small heroes in baby bonnets stand back to back under a full moon, with a sword, a scythe and two blades, and vegetables with glowing eyes close in on them.">
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ Something has gone very wrong in the vegetable garden. The carrots have fangs. T
 Somebody has to deal with it, and the only ones awake are three newborns with swords that are much too big for them. Pick one, go in alone or with a friend, and grow up on the way. If you fall, you're a baby again, but your family remembers.
 
 <p align="center">
-  <img src="pictures/heroes.webp" width="880" alt="The three heroes. Knight: stands in front, blocks, and hits back harder. Rogue: two blades, quick paws, very dirty tricks. Necromancer: never fights alone, the skeletons do the work.">
+  <img src="pictures/heroes.webp" width="880" alt="The three heroes. Knight: stands in front, blocks, and hits back harder. Rogue: two blades, quick paws, very dirty tricks. Necromancer: never fights alone, beaten enemies get up and help.">
 </p>
 
 - **Five maps,** built anew for every run, and a boss waiting at the end.
