@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.05</b>, a download of 2.3 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
+  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.1</b>, a download of 2.5 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
 </p>
 
 <br>
@@ -37,14 +37,14 @@
 
 Something has gone very wrong in the vegetable garden. The carrots have fangs. The peas shoot. The onions cry, and then so do you.
 
-Somebody has to deal with it, and the only ones awake are three newborns with swords that are much too big for them. Pick one, go in alone or with a friend, and grow up on the way. If you fall, you're a baby again, but your family remembers.
+Somebody has to deal with it, and the only ones awake are four newborns with weapons that are much too big for them. Pick one, go in alone or with a friend, and grow up on the way. If you fall, you're a baby again, but your family remembers.
 
 <p align="center">
-  <img src="pictures/heroes.webp" width="880" alt="The three heroes. Knight: stands in front, blocks, and hits back harder. Rogue: two blades, quick paws, very dirty tricks. Necromancer: never fights alone, beaten enemies get up and help.">
+  <img src="pictures/heroes.webp" width="880" alt="The four heroes. Barnaby Ironside, the Knight: stands in front, blocks, and hits back harder. Lorenzo Lupin, the Rogue: two blades, quick paws, very dirty tricks. Mortimer Graves, the Necromancer: never fights alone, beaten enemies get up and help. Riccardo Houdini, the Mage: puts orbs in the air and whacks them at enemies.">
 </p>
 
 - **Five maps,** built anew for every run, and a boss waiting at the end.
-- **19 weapons,** each with a big swing of its own. One of them is a shovel.
+- **20 weapons,** each with a big swing of its own. One of them is a shovel.
 - **You really grow up.** Your hero starts in a nappy and gets bigger, stronger and better dressed.
 - **The Family Tree** stays when everything else is lost, and makes the next newborn a little less helpless.
 - **One or two players,** on Windows, with mouse and keyboard.
@@ -68,7 +68,7 @@ Five acts, one long journey. Each act has its own places, its own vegetables and
 
 | Version | What's coming |
 |---|---|
-| **0.1** | **The Garden, finished.** A fourth hero, the Mage. New talent trees, harder bosses, and skins you have to earn. |
+| **0.1** | **The Garden, finished.** It's here: a fourth hero, the Mage, new talent trees, harder bosses, and skins you have to earn. |
 | **0.11** | **Pumpernickel,** who lifts everything: enemies, barrels, a piece of the floor. |
 | **0.2** | **The Night Market.** The floor moves here, and everything has a weight. |
 | 0.21 | A new hero, **the Cook.** |
