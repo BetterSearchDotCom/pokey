@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.1</b>, a download of 2.5 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
+  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.11</b>, a download of 2.5 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
 </p>
 
 <br>
@@ -69,7 +69,9 @@ Five acts, one long journey. Each act has its own places, its own vegetables and
 | Version | What's coming |
 |---|---|
 | **0.1** | **The Garden, finished.** It's here: a fourth hero, the Mage, new talent trees, harder bosses, and skins you have to earn. |
-| **0.11** | **Pumpernickel,** who lifts everything: enemies, barrels, a piece of the floor. |
+| **0.11** | **More traps, tougher bosses.** It's here, with many small repairs. |
+| 0.12 | **Smarter vegetables.** They learn new tricks, and there are new items to answer them. |
+| 0.13 | A new hero, **Pumpernickel,** who lifts everything: enemies, barrels, a piece of the floor. |
 | **0.2** | **The Night Market.** The floor moves here, and everything has a weight. |
 | 0.21 | A new hero, **the Cook.** |
 | **0.3** | **The Kitchen.** Heat changes the vegetables. Some get soft, some get angry. |
