@@ -17,7 +17,7 @@
 
 <p align="center">
   You need Windows 10 or 11, a graphics card made for games, about 3 GB of space, mouse and keyboard.<br>
-  It's an early version, so it's still growing. Just like its heroes.
+  This is an early version.
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 <p align="center">
   <img src="pictures/scene_carrot.jpg" width="400" alt="A large carrot with heavy eyelids and bad teeth in the garden at night. A worm looks out of its forehead, and slices of other carrots fly through the air.">
   <img src="pictures/scene_dressed.jpg" width="400" alt="The Rogue in a red mask, with spiky green hair, a crown and a jester's collar. Artifacts hang all over him, among them an egg with a face, a piggy bank and a small lemonade stand."><br>
-  <sub>Both pictures are from the running game. The carrot has had a long night. So has the worm.</sub>
+  <sub>The carrot has had a long night. So has the worm.</sub>
 </p>
 
 ## Something is wrong in the vegetable garden
@@ -63,13 +63,11 @@ The carrots have fangs. The peas shoot. The onions cry, and then so do you. The 
 **[All changes of every version](PATCH_NOTES.md)**
 <!-- /new -->
 
-Next big step: the Night Market, with a moving floor and vegetables of its own.
-
 ## Before you install
 
-- **The launcher is less than 1 MB.** It installs the game and keeps it up to date. You don't need an account.
-- **Windows may show a blue warning.** It does that with programs it doesn't know yet, and ours has no paid certificate. If you got the file from anywhere but this page, don't start it.
-- **We collect nothing.** The launcher gets everything from GitHub, where you are now. The game goes online only when you play with a friend.
+- **You don't need an account.**
+- **Windows may show a blue warning,** because the launcher has no paid certificate. If you got the file from anywhere but this page, don't start it.
+- **We collect nothing.**
 
 ## Questions
 
@@ -98,14 +96,14 @@ In the game, open Settings, then Video, and set Graphics Preset to Low.
 <summary><b>How do I get rid of it?</b></summary>
 <br>
 
-Remove the game inside the launcher, and the launcher in Windows' list of apps. Your saved progress stays, in case you change your mind.
+Remove the game inside the launcher, and the launcher in Windows' list of apps. Your saved progress stays.
 </details>
 
 <details>
 <summary><b>I found a mistake, or I have an idea.</b></summary>
 <br>
 
-Wonderful. Write it under <a href="../../issues">Issues</a>, in your own words. A picture helps a lot. If something broke, the launcher can pack a report for you. It stays on your PC until you send it.
+Write it under <a href="../../issues">Issues</a>. If something broke, the launcher can pack a report for you. It stays on your PC until you send it.
 </details>
 
 <br>
