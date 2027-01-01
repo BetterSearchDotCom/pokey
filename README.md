@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>You are a newborn animal. Your sword is much too big. The vegetables bite.</b><br>
-  A sword fighting game for Windows, alone or with a friend.
+  A free sword fighting game for Windows, by Pokey Studio. Play alone or with a friend.
 </p>
 
 <p align="center">
@@ -111,5 +111,5 @@ Wonderful. Write it under <a href="../../issues">Issues</a>, in your own words. 
 <br>
 
 <p align="center">
-  <sub>Made with care, and with far too many vegetables.</sub>
+  <sub>Made by Pokey Studio, with care and far too many vegetables.</sub>
 </p>
