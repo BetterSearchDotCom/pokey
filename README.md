@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.11</b>, a download of 2.5 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
+  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.12</b>, a download of 2.5 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
 </p>
 
 <br>
@@ -45,14 +45,15 @@ Somebody has to deal with it, and the only ones awake are four newborns with wea
 
 - **Five maps,** built anew for every run, and a boss waiting at the end.
 - **20 weapons,** each with a big swing of its own. One of them is a shovel.
+- **49 artifacts** you can wear, from the Whoopee Cushion to the Rocking Horse.
 - **You really grow up.** Your hero starts in a nappy and gets bigger, stronger and better dressed.
 - **The Family Tree** stays when everything else is lost, and makes the next newborn a little less helpless.
 - **One or two players,** on Windows, with mouse and keyboard.
 
 <table>
   <tr>
-    <td width="50%"><img src="pictures/scene_peas.jpg" alt="Three peas with teeth in one pod, one of them asleep with a nightcap. In front of them two furry paws with blades, and a kick on its way."><br><sub>Three peas. One of them is on night shift.</sub></td>
-    <td width="50%"><img src="pictures/scene_onion.jpg" alt="A big purple onion with wet eyes in the garden at night, crying thick tears in front of a furry paw with a sword."><br><sub>Please don't feel sorry for it. That's how it gets you.</sub></td>
+    <td width="50%"><img src="pictures/scene_carrot.jpg" alt="A large carrot with heavy eyelids and bad teeth in the garden at night. A worm looks out of its forehead, and slices of other carrots fly through the air."><br><sub>It has had a long night. So has the worm.</sub></td>
+    <td width="50%"><img src="pictures/scene_dressed.jpg" alt="The Knight with a cooking pot on his head, a paper crown, feathers, and toys hanging all over him."><br><sub>Artifacts aren't kept in a bag. You wear them.</sub></td>
   </tr>
 </table>
 
@@ -70,8 +71,8 @@ Five acts, one long journey. Each act has its own places, its own vegetables and
 |---|---|
 | **0.1** | **The Garden, finished.** It's here: a fourth hero, the Mage, new talent trees, harder bosses, and skins you have to earn. |
 | **0.11** | **More traps, tougher bosses.** It's here, with many small repairs. |
-| 0.12 | **Smarter vegetables.** They learn new tricks, and there are new items to answer them. |
-| 0.13 | A new hero, **Pumpernickel,** who lifts everything: enemies, barrels, a piece of the floor. |
+| **0.12** | **Smarter vegetables.** It's here: they have new moves, and you have ten new artifacts. |
+| 0.13 | **Heroes with new tricks.** The Knight and the Rogue learn something of their own, and there are new rooms to fight in. |
 | **0.2** | **The Night Market.** The floor moves here, and everything has a weight. |
 | 0.21 | A new hero, **the Cook.** |
 | **0.3** | **The Kitchen.** Heat changes the vegetables. Some get soft, some get angry. |
@@ -129,7 +130,7 @@ Windows 10 or 11, a graphics card made for games, and about 2.5 GB of free space
 <summary><b>My friend and I can't play together. Why?</b></summary>
 <br>
 
-Most often one of you has an older version. The launcher shows your version in large letters: compare them, and press Update where needed.
+Most often, one of you has an older version. The game says who. They close the game and press Update in the launcher, then you try again. If the host had to update, there is a new code.
 </details>
 
 <details>
