@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.12</b>, a download of 2.5 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
+  <sub>For Windows 10 and 11, less than 1 MB. With it comes <b>Swordfight Newborn 0.13</b>, a download of 2.6 GB.<br>It's an early version, so it's still growing. Just like its players.</sub>
 </p>
 
 <br>
@@ -44,7 +44,7 @@ Somebody has to deal with it, and the only ones awake are four newborns with wea
 </p>
 
 - **Five maps,** built anew for every run, and a boss waiting at the end.
-- **20 weapons,** each with a big swing of its own. One of them is a shovel.
+- **19 weapons,** each with a big swing of its own. One of them is a shovel.
 - **49 artifacts** you can wear, from the Whoopee Cushion to the Rocking Horse.
 - **You really grow up.** Your hero starts in a nappy and gets bigger, stronger and better dressed.
 - **The Family Tree** stays when everything else is lost, and makes the next newborn a little less helpless.
@@ -53,7 +53,7 @@ Somebody has to deal with it, and the only ones awake are four newborns with wea
 <table>
   <tr>
     <td width="50%"><img src="pictures/scene_carrot.jpg" alt="A large carrot with heavy eyelids and bad teeth in the garden at night. A worm looks out of its forehead, and slices of other carrots fly through the air."><br><sub>It has had a long night. So has the worm.</sub></td>
-    <td width="50%"><img src="pictures/scene_dressed.jpg" alt="The Knight with a cooking pot on his head, a paper crown, feathers, and toys hanging all over him."><br><sub>Artifacts aren't kept in a bag. You wear them.</sub></td>
+    <td width="50%"><img src="pictures/scene_dressed.jpg" alt="The Rogue in a red mask, with spiky green hair, a crown and a jester's collar. Artifacts hang all over him, among them an egg with a face, a piggy bank and a small lemonade stand."><br><sub>Artifacts aren't kept in a bag. You wear them.</sub></td>
   </tr>
 </table>
 
@@ -72,7 +72,7 @@ Five acts, one long journey. Each act has its own places, its own vegetables and
 | **0.1** | **The Garden, finished.** It's here: a fourth hero, the Mage, new talent trees, harder bosses, and skins you have to earn. |
 | **0.11** | **More traps, tougher bosses.** It's here, with many small repairs. |
 | **0.12** | **Smarter vegetables.** It's here: they have new moves, and you have ten new artifacts. |
-| 0.13 | **Heroes with new tricks.** The Knight and the Rogue learn something of their own, and there are new rooms to fight in. |
+| **0.13** | **Heroes with new tricks.** It's here: the Knight pays enemies back for every perfect block, the Rogue strikes when they look away, and there are five new rooms. |
 | **0.2** | **The Night Market.** The floor moves here, and everything has a weight. |
 | 0.21 | A new hero, **the Cook.** |
 | **0.3** | **The Kitchen.** Heat changes the vegetables. Some get soft, some get angry. |
