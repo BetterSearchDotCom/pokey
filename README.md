@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <sub>The button gives you a small launcher. It installs <b>Swordfight Newborn 0.13</b>, a download of 2.6 GB.</sub>
+  <sub>The button gives you a small launcher. It installs <b>Swordfight Newborn 0.14</b>, a download of 2.7 GB.</sub>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <b><a href="PATCH_NOTES.md">What's new in 0.13, and all patch notes</a></b> &nbsp;•&nbsp; <a href="#before-you-install">Is&nbsp;it&nbsp;safe?</a> &nbsp;•&nbsp; <a href="#questions">Questions</a>
+  <b><a href="PATCH_NOTES.md">What's new in 0.14, and all patch notes</a></b> &nbsp;•&nbsp; <a href="#before-you-install">Is&nbsp;it&nbsp;safe?</a> &nbsp;•&nbsp; <a href="#questions">Questions</a>
 </p>
 
 <p align="center">
@@ -32,33 +32,39 @@
 
 ## Something is wrong in the vegetable garden
 
-The carrots have fangs. The peas shoot. The onions cry, and then so do you. The only ones awake are four newborns.
+The carrots have fangs. The peas shoot. The onions cry, and then so do you. The only ones awake are five newborns.
 
 - **You really grow up.** You start in a nappy and get bigger, stronger and better dressed. If you fall, you're a baby again, but your family tree stays and makes the next newborn stronger.
-- **19 weapons, and each one fights differently.** The fishing rod pulls enemies in. The shovel buries them.
+- **20 weapons, and each one fights differently.** The fishing rod pulls enemies in. The shovel buries them.
 - **You wear what you find.** There are 49 artifacts, from the Whoopee Cushion to the Rocking Horse.
 - **Every run is new.** It has five maps, built afresh each time, and a boss waiting at the end.
 
 ## Pick a newborn
 
 <p align="center">
-  <img src="pictures/hero_knight.webp" width="168" alt="The Knight, Barnaby Ironside, with a long sword.">
-  <img src="pictures/hero_rogue.webp" width="168" alt="The Rogue, Lorenzo Lupin, with a red mask and two blades.">
-  <img src="pictures/hero_necromancer.webp" width="168" alt="The Necromancer, Mortimer Graves, with a scythe.">
-  <img src="pictures/hero_mage.webp" width="168" alt="The Mage, Riccardo Houdini, with a top hat and a wand.">
+  <img src="pictures/hero_knight.webp" width="156" alt="The Knight, Barnaby Ironside, with a long sword.">
+  <img src="pictures/hero_rogue.webp" width="156" alt="The Rogue, Lorenzo Lupin, with a red mask and two blades.">
+  <img src="pictures/hero_necromancer.webp" width="156" alt="The Necromancer, Mortimer Graves, with a scythe.">
+  <img src="pictures/hero_mage.webp" width="156" alt="The Mage, Riccardo Houdini, with a top hat and a wand.">
+  <img src="pictures/hero_weightlifter.webp" width="156" alt="The Weightlifter, Pumpernickel Armstrong, a rabbit with a giant barbell across the shoulders.">
 </p>
 
 - **The Knight** stands in front, blocks, and hits back harder.
 - **The Rogue** has two blades, quick paws and very dirty tricks.
 - **The Necromancer** never fights alone. Beaten enemies get up and help.
 - **The Mage** puts orbs in the air and whacks them at enemies.
+- **The Weightlifter** lifts enemies and throws them at the others.
 
 <!-- new -->
-## New in 0.13
+## New in 0.14
 
-- **The Knight pays it back.** Block at exactly the right moment, and your next big swing hits harder.
-- **The Rogue strikes when they look away.** Hit enemies while they're busy with somebody else, or just after they miss you, for a critical hit.
-- **Potato Brutes throw smaller vegetables at you** in harder runs. A kick or a big swing stops them.
+<p align="center">
+  <img src="pictures/new_hero.jpg" alt="Pumpernickel, a brown rabbit in a pink skirt, carries an enormous barbell through the garden at night.">
+</p>
+
+- Play Pumpernickel, the fifth hero. Lift enemies and throw them at the others.
+- Throw the biggest barbell in the world. It rolls over everyone in its way.
+- Recycle weapons you don't want. Hold G, and yours gets better.
 
 **[All changes of every version](PATCH_NOTES.md)**
 <!-- /new -->
@@ -82,7 +88,7 @@ The game uses a free service from Epic, the makers of the Unreal Engine. Epic ge
 <summary><b>How do I play with a friend?</b></summary>
 <br>
 
-One of you chooses "Play with a Friend", then "Host over the Internet", and gets a code. The other chooses "Join a Friend" and types it in. You both need the same version. If it doesn't work, close the game, press Update in the launcher and try again with a new code.
+Start the game. One of you chooses "Play with a Friend", then "Host over the Internet", and gets a code. The other chooses "Join a Friend" and types it in. You both need the same version. If it doesn't work, close the game, press Update in the launcher and try again with a new code.
 </details>
 
 <details>
@@ -103,7 +109,7 @@ Remove the game inside the launcher, and the launcher in Windows' list of apps. 
 <summary><b>I found a mistake, or I have an idea.</b></summary>
 <br>
 
-Write it under <a href="../../issues">Issues</a>. If something broke, the launcher can pack a report for you. It stays on your PC until you send it.
+Write it under <a href="../../issues">Issues</a>. You need a GitHub account for that, and everybody can read it. If something broke, the launcher can pack a report for you. It stays on your PC until you send it.
 </details>
 
 <br>

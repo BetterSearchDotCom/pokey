@@ -2,6 +2,7 @@
 
 All versions of Swordfight Newborn, newest first. [Back to the game](https://github.com/BetterSearchDotCom/pokey)
 
+- **[Version 0.14](#version-014)**, 2 January 2027<br>A fifth hero who throws vegetables at vegetables, and you keep your upgrades when you change weapons.
 - **[Version 0.13](#version-013)**, 1 January 2027<br>New abilities for the Knight and the Rogue, two new moves for the Potato Brute, and five new rooms.
 - **[Version 0.12](#version-012)**, 1 January 2027<br>Ten new artifacts, new moves for seven kinds of enemies, and skills in a new order.
 - **[Version 0.11](#version-011)**, 30 December 2026<br>New traps, bosses with more health, clearer pages and many small fixes.
@@ -11,6 +12,84 @@ All versions of Swordfight Newborn, newest first. [Back to the game](https://git
 - **[Version 0.03](#version-003)**, 28 December 2026<br>Fullscreen and multi-monitor fixes.
 - **[Version 0.02](#version-002)**, 27 December 2026<br>New paths for the Knight and the Rogue, mimics, online play and a full settings menu.
 - **[Version 0.01](#version-001)**, 27 December 2026<br>First playable version for two players.
+
+## Version 0.14
+
+*2 January 2027*
+
+**A fifth hero who throws vegetables at vegetables, and you keep your upgrades when you change weapons.**
+
+### New
+
+- Added a fifth hero: Pumpernickel Armstrong, the Weightlifter. Lift enemies and throw them at the others.
+- The Weightlifter can also hold an enemy as a shield. It takes the hits from the front.
+- Pump (Weightlifter): lift enemies, hit with throws or land 3 weapon hits to get one.
+- Each Pump gives +5% damage and lets you lift heavier enemies. You can have up to 5.
+- Added six skills, 39 talents and three Family Tree paths for the Weightlifter: Bowler, Bodybuilder and Mover.
+- Deadlift (Weightlifter): smash or throw enemies against your weight plate for double damage.
+- Personal Best (Weightlifter): throw a giant barbell that rolls over everyone. Each use in a run deals 20% more damage.
+- Added five achievements with things to wear for the Weightlifter.
+- You now keep all your upgrades when you change weapons.
+- Added a whole new outfit for every hero. Win 5 runs with a hero to get it.
+- A perfect block now protects you from all sides for 1 second, as long as you keep blocking. It's also easier to time.
+- You can now recycle weapons you find. Hold G for +5% damage for the rest of the run.
+- If the recycled weapon has a higher rarity than yours, yours gets that rarity instead.
+- That One! (Necromancer): hit an enemy, and all your minions attack it.
+- Lovely Assistant (Mage): a nearby orb takes a hit for you and flies at whoever did it, once every 5 seconds.
+- Added the Breadbell, a weapon for all heroes. Every swing hits twice.
+- Added the Golden Watering Can, sold by the last merchant for 600 gold.
+- If you own it, a won run gives you 1 more point for the Family Tree, or 2 on Furious and Nightmare.
+
+### Gameplay
+
+- The last fight of map 1 now leaves a weapon for every player.
+- Added a merchant on map 4.
+- The merchant on map 5 now always has a Heroic artifact or better, and the last merchant a Ridiculous one.
+- The Hungry Well is now on every map from 2 to 5 and stays open after you win something.
+- The Hungry Well can now also give you weapons and Common artifacts.
+- Artifacts from your last run now come up less often.
+- Dents and Give It Back (Knight): your next big swing now hits all enemies around you, up to 4 metres away.
+- Quick Breather (Knight): normal blocks now give you Dents, too.
+- With Storm Child, the Rogue's Unwatched now sets off fire, frost or lightning.
+- The game now freezes far less often when it saves.
+
+### Balance
+
+- Merchants: prices now rise by 20% with every map instead of 12%.
+- Merchants: whetstones now cost 15 gold more for each one you already have.
+- Merchants: weapons now cost 60 gold. For a higher rarity than yours, you also pay what the blacksmith takes for it.
+- Hungry Well: chance to win is now always 75%, instead of 25% to 80% depending on the try.
+- Hungry Well: the first try of a run now costs 60 gold, and each one after it 40% more.
+
+### Interface
+
+- Some skills have a new key. The keys now go from left to right in the order you unlock the skills.
+- The hero page now lists the special rules you play with and what is behind every number. Press C.
+- Cards now tell you if something does nothing for you, or only partly works.
+
+### Graphics & Audio
+
+- New effects and sounds for perfect blocks and Dents.
+
+### Bug Fixes
+
+- Fixed heroes getting stuck inside enemies that dig themselves up under them.
+- Fixed two heroes getting stuck inside each other after a charge into a dead end.
+- Fixed stuck carrots hovering above the ground when hit by frost.
+- Fixed a power cut right after saving being able to wipe your progress.
+- Fixed "Too far away!" showing up right next to the thief in Stop, Thief!
+- Fixed the end page naming the garden when a burst pipe defeated you.
+- Fixed Count Beet's guests not coming when he calls them after a drink.
+- Fixed Thirsty enemies healing once for each target they hit. They now heal once per attack.
+- Fixed Corporal Corn's shots being invisible on a bad connection for players who join a friend.
+
+### Known Issues
+
+- The left arm of the Knight sinks into his nightgown.
+- In windowed mode on a second monitor, the game may fill the screen for two seconds at startup.
+- The game may freeze for a moment now and then with a frame rate limit above 60.
+
+[Back to the list](#patch-notes)
 
 ## Version 0.13
 
@@ -39,11 +118,9 @@ All versions of Swordfight Newborn, newest first. [Back to the game](https://git
 - Cursed enemies now run in circles around whoever cursed them instead of running away.
 - From Grumpy on, Count Beet turns the lights out after 15 seconds at the latest.
 - From Grumpy on, he then does it every 18 to 22 seconds instead of every 25 to 30.
-- Runs from 0.11 and 0.12 can be resumed.
 
 ### Interface
 
-- Dents and Unwatched are explained when you choose your hero and on the hero page. Press C.
 - Enemies that resist falls and stuns now show crossed-out stars next to their health.
 
 ### Graphics & Audio
@@ -108,7 +185,6 @@ All versions of Swordfight Newborn, newest first. [Back to the game](https://git
 - On higher danger levels, the new traps rest for a shorter time between two strikes.
 - Slam (Knight) now hits when he lands.
 - Two Banners, War Cries or Paper Crowns no longer add up. The stronger one counts.
-- Runs from 0.11 can be resumed.
 
 ### Balance
 
@@ -127,10 +203,8 @@ All versions of Swordfight Newborn, newest first. [Back to the game](https://git
 - When you use a skill that works in a circle, a turquoise ring now shows how far it reaches.
 - The icon of such a skill now shows how many enemies are in reach.
 - Drama Queen (Family Tree) now uses V instead of C.
-- Waiting for a friend now shows what happens when the time is up.
 - The end page now counts down to the next run.
 - Added Upscaling Method to the settings.
-- Reworded many skills, talents and artifacts.
 
 ### Graphics & Audio
 
@@ -138,7 +212,6 @@ All versions of Swordfight Newborn, newest first. [Back to the game](https://git
 - Enemies now show whether they are burning, poisoned, bleeding or slowed.
 - Slam and Shockwave now break pieces out of the ground.
 - Changed the colour of Thousand Cuts from red to cream and orange.
-- Added sounds for the new artifacts.
 - Added sounds for falling lamps and other things that crash down near you.
 
 ### Bug Fixes
