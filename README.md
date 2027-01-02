@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <sub>The button gives you a small launcher. It installs <b>Swordfight Newborn 0.14</b>, a download of 2.7 GB.</sub>
+  <sub>The button gives you a small launcher. It installs <b>Swordfight Newborn 0.15</b>, a download of 2.7 GB.</sub>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <b><a href="PATCH_NOTES.md">What's new in 0.14, and all patch notes</a></b> &nbsp;•&nbsp; <a href="#before-you-install">Is&nbsp;it&nbsp;safe?</a> &nbsp;•&nbsp; <a href="#questions">Questions</a>
+  <b><a href="PATCH_NOTES.md">What's new in 0.15, and all patch notes</a></b> &nbsp;•&nbsp; <a href="#before-you-install">Is&nbsp;it&nbsp;safe?</a> &nbsp;•&nbsp; <a href="#questions">Questions</a>
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@ The carrots have fangs. The peas shoot. The onions cry, and then so do you. The 
 - **You really grow up.** You start in a nappy and get bigger, stronger and better dressed. If you fall, you're a baby again, but your family tree stays and makes the next newborn stronger.
 - **20 weapons, and each one fights differently.** The fishing rod pulls enemies in. The shovel buries them.
 - **You wear what you find.** There are 49 artifacts, from the Whoopee Cushion to the Rocking Horse.
-- **Every run is new.** It has five maps, built afresh each time, and a boss waiting at the end.
+- **Every run is new.** It has five maps full of traps, built afresh each time, and a boss waiting at the end.
 
 ## Pick a newborn
 
@@ -56,15 +56,13 @@ The carrots have fangs. The peas shoot. The onions cry, and then so do you. The 
 - **The Weightlifter** lifts enemies and throws them at the others.
 
 <!-- new -->
-## New in 0.14
+## New in 0.15
 
 <p align="center">
-  <img src="pictures/new_hero.jpg" alt="Pumpernickel, a brown rabbit in a pink skirt, carries an enormous barbell through the garden at night.">
+  <img src="pictures/new_fire.jpg" alt="A wall of fire burns right across the path in the garden at night. Behind it stand a scarecrow and a hedge with red roses.">
 </p>
 
-- Play Pumpernickel, the fifth hero. Lift enemies and throw them at the others.
-- Throw the biggest barbell in the world. It rolls over everyone in its way.
-- Recycle weapons you don't want. Hold G, and yours gets better.
+**The maps bite.** Traps now stand where you fight, and 15 rooms are new.
 
 **[All changes of every version](PATCH_NOTES.md)**
 <!-- /new -->

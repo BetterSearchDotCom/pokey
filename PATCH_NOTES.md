@@ -2,6 +2,7 @@
 
 All versions of Swordfight Newborn, newest first. [Back to the game](https://github.com/BetterSearchDotCom/pokey)
 
+- **[Version 0.15](#version-015)**, 2 January 2027<br>The maps bite: more traps where you walk and fight, and 15 new rooms to meet them in.
 - **[Version 0.14](#version-014)**, 2 January 2027<br>A fifth hero who throws vegetables at vegetables, and you keep your upgrades when you change weapons.
 - **[Version 0.13](#version-013)**, 1 January 2027<br>New abilities for the Knight and the Rogue, two new moves for the Potato Brute, and five new rooms.
 - **[Version 0.12](#version-012)**, 1 January 2027<br>Ten new artifacts, new moves for seven kinds of enemies, and skills in a new order.
@@ -12,6 +13,61 @@ All versions of Swordfight Newborn, newest first. [Back to the game](https://git
 - **[Version 0.03](#version-003)**, 28 December 2026<br>Fullscreen and multi-monitor fixes.
 - **[Version 0.02](#version-002)**, 27 December 2026<br>New paths for the Knight and the Rogue, mimics, online play and a full settings menu.
 - **[Version 0.01](#version-001)**, 27 December 2026<br>First playable version for two players.
+
+## Version 0.15
+
+*2 January 2027*
+
+**The maps bite: more traps where you walk and fight, and 15 new rooms to meet them in.**
+
+### New
+
+- Added 15 rooms, among them a sinkhole, a gatehouse and a slope with barrels to kick down.
+- Traps now stand where you have to pass, and from Angry on there are more of them in every fight.
+- Talents now show what you have and what the next point brings. No more sums.
+- The Family Tree is tidier. Point at a bonus to see where it is, click to go there.
+- Jack-in-the-Box (Mage): your orbs and your thrown hat now set Jack off, too. He then punches the nearest enemy.
+- Can't lift an enemy? The Weightlifter now bumps it for 180% of your damage and gets 1 Pump.
+- The last room of every map is new. You see the chest and all three portals from the door.
+- Added walls of fire and steam that come and go in a steady beat.
+
+### Gameplay
+
+- Only one enemy at a time shoots at you now.
+- The last 20 rooms you fought in no longer come back in your next run, as long as others fit.
+- Made six large rooms smaller.
+- Smack and Good Pick (Weightlifter) now also work with the weight plate.
+- A ring now shows how long you can hold an enemy (Weightlifter) or stay in your hat (Mage).
+- You now always see the pot, barrel or weight plate you carry. A plate on the ground shows how long it lasts.
+
+### Balance
+
+- Traps now deal 15% more damage on Grumpy, 20% on Angry, 25% on Furious and 30% on Nightmare.
+- Stinging nettles now sting only once more after you touch them, instead of three times.
+- Smack (Weightlifter) now deals 100% of your damage instead of 150%.
+- Excuse Me (Weightlifter): a boss now breaks your weight plate with 1 hit instead of 5.
+- Teddy now saves you only once per run, and then it's gone.
+- With Storm Child, the Rogue's Unwatched now deals double damage instead of setting off fire, frost or lightning.
+
+### Interface
+
+- Skills, talents, artifacts and the Family Tree now say more simply what they do.
+
+### Graphics & Audio
+
+- Beast Mode (Weightlifter) now changes your voice from a squeak to a roar.
+- Hat Trick (Mage) has new sounds. Inside your hat, the world is muffled, but you still hear enemies' warnings.
+
+### Bug Fixes
+
+- Fixed enemies walking up and down without ever reaching you.
+- Fixed the Pumpking's sword hurting you while it passed over your head. The blade now comes down to you.
+- Fixed enemies stepping on the same rake again and again.
+- Fixed Special Delivery (Weightlifter) stunning enemies for less time if you had carried them for long.
+- Fixed cabbages surviving Healthy Snack (Weightlifter) after you eat them.
+- Fixed friends seeing the Weightlifter's arm stick out of the back.
+
+[Back to the list](#patch-notes)
 
 ## Version 0.14
 
